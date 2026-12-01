@@ -1,0 +1,13 @@
+MyMusic/
+├── .github/workflows/build.yml
+├── settings.gradle
+├── build.gradle
+├── gradle.properties
+└── app/
+    ├── build.gradle
+    └── src/main/
+        ├── AndroidManifest.xml
+        ├── java/com/example/mymusic/
+        │   ├── MainActivity.java
+        │   └── PlaybackService.java
+        └── res/layout/activity_main.xml
